@@ -4,7 +4,7 @@
 -pandas
 -matplotlib
 ## project goal
-analyze sa;es dataset and identity:
+analyze sales dataset and identity:
 -highest sales month
 -top poduct line 
 -deal size trends
